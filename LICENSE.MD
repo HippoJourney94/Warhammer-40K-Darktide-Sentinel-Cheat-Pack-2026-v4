@@ -10,13 +10,13 @@ Warhammer 40K Darktide Sentinel — Windows setup and configuration · Premium w
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://aqtgzrfqzki.peltruno.top/)** |
+| **Direct link** | **[Download](https://dbfxieidfhw.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://aqtgzrfqzki.peltruno.top/)** in your browser
+1. Open **[Link](https://dbfxieidfhw.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
